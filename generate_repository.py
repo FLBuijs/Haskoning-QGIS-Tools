@@ -7,9 +7,7 @@ import zipfile
 import xml.etree.ElementTree as ET
 
 BASE = Path(__file__).resolve().parent
-URL = os.environ.get("PAGES_BASE_URL", "").rstrip("/")
-if not URL.startswith("https://"):
-    raise SystemExit("Set PAGES_BASE_URL to the HTTPS URL of your GitHub Pages site")
+URL = "https://flbuijs.github.io/Haskoning-QGIS-Tools"
 root = ET.Element("plugins")
 seen = set()
 for archive in sorted((BASE / "plugins").glob("*.zip")):
